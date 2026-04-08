@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
-  "name": "헤이셀러 추출기 V2",
-  "version": "2.0.0",
+  "name": "헤이셀러 추출기 0.3",
+  "version": "0.3.0",
   "permissions": ["sidePanel", "storage", "scripting"],
   "host_permissions": [
     "https://*.heyseller.kr/*" 
